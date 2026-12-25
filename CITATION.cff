@@ -7,6 +7,7 @@ title: 'tf-jev: Natural-language compiler for native Text-Fabric search queries'
 authors:
   - family-names: Sosnovshchenko
     given-names: Oleksandr (Alex)
+    orcid: "https://orcid.org/0009-0004-3846-8829"
 version: 0.1.0.dev0
 repository-code: https://github.com/alexsosn/tf-jev
 license: MIT
